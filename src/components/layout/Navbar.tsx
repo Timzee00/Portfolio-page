@@ -20,7 +20,7 @@ export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const isAdmin = pathname?.startsWith("/admin") ?? false;
   const navLinks = pathname === "/classic"
-    ? navLinks.map((link) => link.href.startsWith("/#")
+    ? LINKS.map((link) => link.href.startsWith("/#")
         ? { ...link, href: `/classic${link.href}` }
         : link)
     : LINKS;
