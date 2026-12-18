@@ -806,6 +806,8 @@ h1 em, h2 em { color: var(--gold); font-weight: 500; }
   .orbit-heading { align-items: flex-start; flex-direction: column; }
   .js .carousel-viewport { height: 480px; }
   .js .carousel-slide { top: 22px; width: min(82vw, 370px); height: 430px; }
+  .js .carousel-slide { visibility: hidden; }
+  .js .carousel-slide.is-active { visibility: visible; }
   .carousel-slide .project-art { min-height: 225px; }
   .work-grid { gap: 28px 14px; }
   .work-card .project-art { min-height: 260px; }
