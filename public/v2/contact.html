@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start a website, software, 3D or motion project with Zee_dev.">
+  <meta name="theme-color" content="#100e0b">
+  <title>Start a Project — Zee_dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://github.com/Timzee00.png?size=64">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script>document.documentElement.classList.add('js');try{var savedTheme=localStorage.getItem('zee-theme');if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme}catch(error){}</script>
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Zee_dev home"><span class="brand-mark">Z</span><span>Zee_dev</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span class="menu-lines" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-primary-nav>
+      <a href="work.html">Work</a><a href="about.html">Studio</a><a href="contact.html" aria-current="page">Contact</a><a class="nav-cta" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle><span class="theme-glyph" aria-hidden="true">◐</span></button>
+  </header>
+  <main id="main" class="wrap page-main" data-page="contact">
+    <section class="contact-layout">
+      <div class="contact-copy" data-reveal>
+        <p class="eyebrow">Start a project</p>
+        <h1>Tell me what<br><em>you’re imagining.</em></h1>
+        <p>Share a little about the idea, the people it’s for and where you’d like to take it. I’ll get back to you by email.</p>
+        <div class="contact-direct"><span class="eyebrow">Prefer email?</span><a href="mailto:timzeegraphics@gmail.com">timzeegraphics@gmail.com <span aria-hidden="true">↗</span></a></div>
+        <div class="contact-note"><span class="status-dot" aria-hidden="true"></span><p>Good projects start with a conversation. You don’t need every detail figured out yet.</p></div>
+      </div>
+      <form class="project-form" action="https://formspree.io/f/xwpgzwer" method="post" data-contact-form data-reveal>
+        <div class="form-heading"><span class="eyebrow">A few details</span><span class="form-required">* required</span></div>
+        <label for="contact-name">Your name <span>*</span></label>
+        <input id="contact-name" name="name" autocomplete="name" required>
+        <label for="contact-email">Email address <span>*</span></label>
+        <input id="contact-email" type="email" name="email" autocomplete="email" required>
+        <label for="contact-type">What are you looking to make?</label>
+        <select id="contact-type" name="project_type">
+          <option value="">Choose a direction</option>
+          <option value="Website or online store">Website or online store</option>
+          <option value="Software or digital product">Software or digital product</option>
+          <option value="3D or motion">3D or motion</option>
+          <option value="Graphic design or video">Graphic design or video</option>
+          <option value="Something else">Something else</option>
+        </select>
+        <label for="contact-message">A little about the project <span>*</span></label>
+        <textarea id="contact-message" name="message" rows="6" placeholder="What are you hoping to make? Who is it for?" required></textarea>
+        <button class="button button-primary form-submit" type="submit"><span data-submit-label>Send enquiry</span><span aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+        <p class="form-privacy">Your details are used to reply to this enquiry.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark">Z</span><span>Zee_dev</span></a><p>Independent digital work by Timileyin Salawudeen.</p><div class="footer-links"><a href="mailto:timzeegraphics@gmail.com">Email</a><a href="https://github.com/Timzee00" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/salawudeen-timileyin-80a795374/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://x.com/Salawudeen6002" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://wa.me/2349167151683?text=Hi%20Timzee%2C%20I%20got%20your%20contact%20from%20your%20portfolio." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div><small>© <span data-year>2026</span> Zee_dev</small></footer>
+</body>
+</html>
