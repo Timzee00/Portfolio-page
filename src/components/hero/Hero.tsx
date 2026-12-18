@@ -56,7 +56,7 @@ export function Hero({ roles = DEFAULT_ROLES, avatarUrl, resumeUrl, backgroundTy
         <div className="max-w-3xl">
           <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="mb-7 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.28em] text-muted"><span className="h-px w-8 bg-accent-dev" />Building ideas into digital experiences</motion.div>
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.55 }}>
-            <h1 className="font-display text-[clamp(4.5rem,12vw,9.5rem)] font-bold leading-[0.78] tracking-[-0.075em]"><span className="block text-accent-design">TIM</span><span className="ml-[0.12em] block font-mono text-[0.76em] tracking-[-0.09em] text-accent-dev">ZEE<span className="text-foreground">.</span></span></h1>
+            <h1 className="whitespace-nowrap font-display text-[clamp(3.25rem,11.2vw,9.5rem)] font-bold leading-none tracking-[-0.075em]"><span className="text-accent-design">TIM</span><span className="ml-[0.12em] font-mono text-[0.76em] tracking-[-0.09em] text-accent-dev">ZEE<span className="text-foreground">.</span></span></h1>
           </motion.div>
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22, duration: 0.5 }} className="mt-9 flex min-h-8 items-center gap-3 font-mono text-sm text-muted sm:text-base"><span className="text-accent-dev">/</span><TypingRole roles={roles} /></motion.div>
           <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.32, duration: 0.5 }} className="mt-7 max-w-xl text-base leading-7 text-muted sm:text-lg sm:leading-8">I design, build and experiment with software, brands and digital products — turning rough ideas into things people can actually use.</motion.p>
@@ -68,12 +68,12 @@ export function Hero({ roles = DEFAULT_ROLES, avatarUrl, resumeUrl, backgroundTy
           <div className="relative overflow-hidden rounded-[1.5rem] border border-muted/20 bg-surface/75 shadow-2xl backdrop-blur-md">
             <div className="flex items-center justify-between border-b border-muted/15 px-5 py-4 font-mono text-[10px] uppercase tracking-[0.2em] text-muted"><span>timzee / portfolio</span><span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-accent-dev" />online</span></div>
             <div className="grid min-h-[22rem] grid-cols-2 gap-px bg-muted/10 p-px">
-              <div className="relative col-span-2 flex min-h-40 items-end overflow-hidden bg-background p-6"><div className="absolute right-[-2rem] top-[-3rem] h-44 w-44 rounded-full border border-accent-design/25" /><div className="absolute right-8 top-8 h-24 w-24 rounded-full border border-accent-dev/30" /><div><p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent-design">01 / curiosity</p><p className="mt-2 max-w-xs font-display text-2xl font-semibold leading-tight">There is more here than a portfolio.</p></div></div>
+              <div className="relative col-span-2 flex min-h-40 items-center justify-between gap-4 overflow-hidden bg-background p-5 sm:p-6"><div className="absolute right-[-2rem] top-[-3rem] h-44 w-44 rounded-full border border-accent-design/25" /><div className="absolute right-8 top-8 h-24 w-24 rounded-full border border-accent-dev/30" /><div className="relative z-10"><p className="font-mono text-[10px] uppercase tracking-[0.25em] text-accent-design">01 / curiosity</p><p className="mt-2 max-w-xs font-display text-xl font-semibold leading-tight sm:text-2xl">There is more here than a portfolio.</p></div>{avatarUrl && <img src={mediaUrl(avatarUrl)} alt="Timzee" className="relative z-10 h-20 w-20 shrink-0 rounded-full border-2 border-accent-dev/40 object-cover shadow-xl shadow-accent-dev/10 sm:h-28 sm:w-28" />}</div>
               <div className="bg-background p-5"><p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">Focus</p><p className="mt-8 font-display text-xl font-semibold">Code × Design</p></div>
               <div className="bg-background p-5"><p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">Next</p><a href="#about" className="mt-8 block font-display text-xl font-semibold transition-colors hover:text-accent-dev">See the story →</a></div>
             </div>
           </div>
-          {avatarUrl && <div className="absolute -bottom-6 -left-5 hidden h-20 w-20 overflow-hidden rounded-2xl border-4 border-background shadow-xl sm:block"><img src={mediaUrl(avatarUrl)} alt="" className="h-full w-full object-cover" /></div>}
+
         </motion.div>
       </div>
 
