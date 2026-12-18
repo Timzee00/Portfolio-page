@@ -32,7 +32,7 @@ const PROJECTS = [
     summary: "A multi-restaurant ordering platform where restaurants submit menus for approval, customers place orders, and dispatch riders deliver with an OTP check.",
     focus: "The published project connects restaurant listings and menu approval with customer ordering and dispatch-rider delivery.",
     description: "The portfolio record describes restaurant-submitted menus and prices, owner approval, customer orders from approved restaurants and a dispatch area with a built-in delivery OTP.",
-    tags: ["React", "Vite", "Tailwind CSS", "Restaurant ordering", "Dispatch", "Delivery OTP"],
+    tags: ["JavaScript", "React", "Vite", "Tailwind CSS", "Restaurant ordering", "Dispatch", "Delivery OTP"],
     features: ["Restaurant menus and prices", "Restaurant approval flow", "Customer ordering from approved restaurants", "Dispatch rider delivery with OTP"],
     challenges: "",
     solutions: "",
@@ -41,7 +41,7 @@ const PROJECTS = [
     images: ["0301592d-e8b9-4caa-9479-aaf2d94b9282.jpg", "105aba95-2007-4483-a0ee-929fc60b1387.jpg", "e44a017f-acb4-4944-bedf-07bb6c915a63.jpg", "f182b7e0-11ea-4157-880b-c2d39e71d791.jpg"]
   },
   {
-    id: "timzee-tech-blog", title: "Blipmood", category: "Community · Social platform", filter: "community", recordTitle: "Portfolio record: Timzee Tech Blog",
+    id: "timzee-tech-blog", title: "Blipmood", category: "Community · Social platform", filter: "community",
     summary: "A community platform bringing together a personalized feed, messaging, communities, short-form video, stories, creator tools and a marketplace.",
     focus: "A social product built around community conversations, creator content and a mix of feed, chat, video and marketplace experiences.",
     description: "The GitHub project README identifies the product as Blipmood; the published portfolio record still uses its historical project slug, timzee-tech-blog, and describes a blog combined with social video, discussions, novels and real-time chats.",
@@ -322,7 +322,7 @@ const projectImageUrl = (image) => MEDIA + image;
     }
 
     positionSlides();
-    showSlide(0, false);
+    showSlide(0);
     if (prev) prev.addEventListener("click", () => showSlide(activeIndex - 1));
     if (next) next.addEventListener("click", () => showSlide(activeIndex + 1));
     carousel.addEventListener("keydown", (event) => {
