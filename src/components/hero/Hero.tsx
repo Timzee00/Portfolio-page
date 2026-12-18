@@ -58,12 +58,12 @@ export function Hero({ roles = DEFAULT_ROLES, avatarUrl, resumeUrl, backgroundTy
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.55 }}>
             <h1 className="flex w-fit max-w-full items-center whitespace-nowrap font-display text-[clamp(3.25rem,10vw,7.5rem)] font-bold leading-none tracking-[-0.075em]"><span className="text-accent-design">TIM</span><span className="ml-[0.12em] font-mono text-[0.76em] tracking-[-0.09em] text-accent-dev">ZEE<span className="text-foreground">.</span></span></h1>
           </motion.div>
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22, duration: 0.5 }} className="mt-9 flex min-h-8 items-center gap-3 font-mono text-sm text-muted sm:text-base"><span className="text-accent-dev">/</span><TypingRole roles={roles} /></motion.div>
           {avatarUrl && <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.16, duration: 0.55 }} className="mt-6 w-fit">
             <div className="aspect-[4/5] w-[min(68vw,18rem)] overflow-hidden rounded-[1.75rem] border border-foreground/20 bg-surface shadow-xl sm:w-64">
               <img src={mediaUrl(avatarUrl)} alt="Portrait of Timzee" className="h-full w-full object-cover object-top" />
             </div>
           </motion.div>}
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22, duration: 0.5 }} className="mt-9 flex min-h-8 items-center gap-3 font-mono text-sm text-muted sm:text-base"><span className="text-accent-dev">/</span><TypingRole roles={roles} /></motion.div>
           <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.32, duration: 0.5 }} className="mt-7 max-w-xl text-base leading-7 text-muted sm:text-lg sm:leading-8">I design, build and experiment with software, brands and digital products — turning rough ideas into things people can actually use.</motion.p>
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.42, duration: 0.5 }} className="mt-9 flex flex-wrap gap-3"><a href="#projects" data-cursor="magnetic" className="rounded-full bg-accent-design px-6 py-3 text-sm font-medium text-background transition-transform hover:scale-[1.04]">Explore the work</a><a href="#contact" data-cursor="magnetic" className="rounded-full border border-muted/35 px-6 py-3 text-sm font-medium transition-colors hover:border-accent-dev hover:text-accent-dev">Start a conversation</a></motion.div>
         </div>
