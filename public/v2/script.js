@@ -1,45 +1,75 @@
-const PROJECTS = {
-  "nima-collection": {
-    title: "NIMA COLLECTION",
-    category: "Commerce · Web experience",
-    summary: "A modern Nigerian e-commerce storefront with connected tools for the work behind every order.",
-    focus: "NIMA COLLECTION brings the storefront, inventory, checkout, WhatsApp ordering and staff management into one connected experience.",
-    description: "The project pairs a customer-facing shop with practical operations tools, so browsing, ordering and day-to-day work sit closer together.",
-    tags: ["E-commerce", "Inventory", "Checkout", "WhatsApp ordering"],
-    art: "nima",
-    visual: '<div class="art-browser"><span></span><span></span><span></span><div class="art-image"></div><div class="art-lines"></div></div><div class="art-stamp">N / C</div>'
+const MEDIA = "https://gqriyxxwycyvnfseleuj.supabase.co/storage/v1/object/public/portfolio-media/projects/";
+const PROJECTS = [
+  {
+    id: "nima-store", title: "NIMA COLLECTION", category: "E-commerce · Lifestyle & retail", filter: "commerce",
+    summary: "A modern Nigerian online mini-store for discovering and ordering useful, playful, and giftable everyday products.",
+    focus: "A full-stack storefront with product discovery, checkout, WhatsApp ordering, order history and a protected staff control room.",
+    description: "The portfolio record describes a product catalogue with categories, search, product galleries, variants and stock tracking, alongside staff tools for orders, inventory, customer support and downloadable receipts.",
+    tags: ["Next.js", "React", "TypeScript", "Neon PostgreSQL", "Vercel Blob", "Checkout", "Inventory", "WhatsApp ordering"],
+    features: ["Product catalogue, categories and search", "Product galleries, variants and stock tracking", "Cart, checkout, order history and WhatsApp ordering", "Protected staff tools for products, orders, inventory and support", "Downloadable PDF and image receipts"],
+    challenges: "Managing inventory, product variants, order processing and checkout while keeping the store responsive.",
+    solutions: "A database-driven store with stock validation, transactional order processing, WhatsApp ordering and a protected admin dashboard.",
+    lessons: "Connecting interface work with backend APIs and databases while handling stock consistency, validation and order management.",
+    live: "https://nimastore.vercel.app", github: "https://github.com/Timzee00/Nima-Store", video: "https://nimastore.vercel.app/nima-hero-6.mp4",
+    poster: "https://nimastore.vercel.app/hero-poster.svg",
+    images: ["febe9294-ded0-4408-ac27-1aac8463a084.jpg", "10730475-1f20-4139-876a-cbbb811c9b1f.jpg", "c3381ee1-0b6f-42e1-8839-4c77435845fc.jpg", "8593ad02-ecd4-4190-adc3-5b5da3cd46e0.jpg", "294ba21e-bf18-4b70-9f98-0f1ca16f632b.jpg"]
   },
-  "the-verge": {
-    title: "THE VERGE",
-    category: "Business tools · Product",
-    summary: "A business operating system designed to bring the moving parts of a small business into focus.",
-    focus: "THE VERGE brings inventory, customers, orders, finance, analytics and AI assistance into a single workspace for SMEs.",
-    description: "The product concept centers on a clear view of operations and the everyday decisions that keep a business moving.",
-    tags: ["Operations", "Inventory", "Finance", "Analytics", "AI assistance"],
-    art: "verge",
-    visual: '<div class="verge-orb"></div><div class="verge-window"><span>THE VERGE / OVERVIEW</span><b>Operations<br>in focus.</b><i></i><i></i><i></i></div>'
+  {
+    id: "the-pulpit", title: "The Pulpit", category: "AI · Scripture study", filter: "ai",
+    summary: "A form-driven prompt builder that sends structured instructions to an LLM API, parses its JSON response and renders a sermon experience using HTML, CSS and JavaScript.",
+    focus: "A sermon and Bible-study helper for people preparing a topic, finding relevant verses and shaping a message.",
+    description: "The portfolio record describes a frontend-only flow: users enter a topic, an LLM API returns structured JSON, and the page renders a sermon interface without a custom backend or database.",
+    tags: ["HTML", "CSS", "JavaScript", "LLM API", "Sermon preparation", "Bible study"],
+    features: ["Suggests sermon topics and relevant Bible verses", "Lets users add a topic of their own", "Renders a sermon interface from structured AI output"],
+    challenges: "The project record notes that the system prompt used many AI tokens, which could exhaust the available response budget before completion.",
+    solutions: "The recorded aim is to help people prepare sermons and research topics for Bible study.",
+    lessons: "",
+    live: "https://the-pulpit.netlify.app/", github: "https://github.com/Timzee00/the-pulpit",
+    images: ["1abbe901-01e6-4b1a-929f-8371c47954d7.jpg", "f2dbd443-fea0-4709-9aab-b4e0f8f965bc.jpg", "f51b1ab7-1248-49aa-8522-e4970de47edd.jpg"]
   },
-  "swisskit": {
-    title: "SwissKit",
-    category: "Digital platform · Product",
-    summary: "A digital platform centered on useful tools, accounts, rewards and administration.",
-    focus: "SwissKit brings practical tools, account experiences, rewards and admin management together in one platform.",
-    description: "The project is shaped around a simple premise: make useful digital services easier to find and use.",
-    tags: ["Digital tools", "Accounts", "Rewards", "Administration"],
-    art: "swisskit",
-    visual: '<div class="swiss-tile swiss-tile-one">S</div><div class="swiss-tile swiss-tile-two">+</div><div class="swiss-label">TOOLS FOR<br>EVERYDAY</div><div class="swiss-ring"></div>'
+  {
+    id: "delixious-frontend", title: "Delixious", category: "Food ordering · Marketplace", filter: "commerce",
+    summary: "A multi-restaurant ordering platform where restaurants submit menus for approval, customers place orders, and dispatch riders deliver with an OTP check.",
+    focus: "The published project connects restaurant listings and menu approval with customer ordering and dispatch-rider delivery.",
+    description: "The portfolio record describes restaurant-submitted menus and prices, owner approval, customer orders from approved restaurants and a dispatch area with a built-in delivery OTP.",
+    tags: ["React", "Vite", "Tailwind CSS", "Restaurant ordering", "Dispatch", "Delivery OTP"],
+    features: ["Restaurant menus and prices", "Restaurant approval flow", "Customer ordering from approved restaurants", "Dispatch rider delivery with OTP"],
+    challenges: "",
+    solutions: "",
+    lessons: "",
+    live: "https://delixious.netlify.app", github: "https://github.com/Timzee00/delixious-frontend",
+    images: ["0301592d-e8b9-4caa-9479-aaf2d94b9282.jpg", "105aba95-2007-4483-a0ee-929fc60b1387.jpg", "e44a017f-acb4-4944-bedf-07bb6c915a63.jpg", "f182b7e0-11ea-4157-880b-c2d39e71d791.jpg"]
   },
-  "timzee-md": {
-    title: "Timzee MD",
-    category: "Automation · Messaging",
-    summary: "A WhatsApp automation concept for everyday business workflows and smarter replies.",
-    focus: "Timzee MD explores business workflows, smart replies and messaging tools through WhatsApp automation.",
-    description: "The concept focuses on helping routine conversations move forward with less manual effort.",
-    tags: ["WhatsApp", "Automation", "Smart replies", "Workflows"],
-    art: "timzeemd",
-    visual: '<div class="chat-bubble chat-bubble-one">Hello, how can I help?</div><div class="chat-bubble chat-bubble-two">Let’s get that sorted.</div><div class="chat-badge">T</div>'
+  {
+    id: "timzee-tech-blog", title: "Blipmood", category: "Community · Social platform", filter: "community", recordTitle: "Portfolio record: Timzee Tech Blog",
+    summary: "A community platform bringing together a personalized feed, messaging, communities, short-form video, stories, creator tools and a marketplace.",
+    focus: "A social product built around community conversations, creator content and a mix of feed, chat, video and marketplace experiences.",
+    description: "The GitHub project README identifies the product as Blipmood; the published portfolio record still uses its historical project slug, timzee-tech-blog, and describes a blog combined with social video, discussions, novels and real-time chats.",
+    tags: ["JavaScript", "HTML", "CSS", "Supabase", "Communities", "Messaging", "Short-form video", "Marketplace"],
+    features: ["Personalized feed and profiles", "Messaging and communities", "Short-form video and stories", "Creator tools and marketplace", "Moderation and an authenticated AI assistant"],
+    challenges: "The portfolio record notes UI/UX work and Supabase issues.",
+    solutions: "The original project goal was to bring social video, discussion, novels and chat into one place.",
+    lessons: "The portfolio record's lesson: with determination, a difficult project can be built.",
+    live: "https://timzee-tech-blog.netlify.app/", github: "https://github.com/Timzee00/timzee-tech-blog",
+    images: ["0e6f33a5-bca6-4ed6-ba6f-92cb3c3e33b9.jpg", "629cb033-24fe-445f-aca7-b8f0e5d0b10b.jpg", "8ddb33cc-ed15-4403-8529-083f0f51238f.jpg", "931ea055-f7aa-4989-85e9-f4feb4bf5874.jpg", "9992b70a-019e-4432-a3ae-cf99cef096e4.jpg", "b220bb6f-255d-46c2-ad8d-42b5477aa590.jpg", "bb8310f6-4f57-4a9a-a7f9-12402360e03f.jpg", "ca495073-afda-436b-aff4-f46e7f018ddf.jpg", "fb9645d3-06fd-4f69-8c8b-b4f682ac5900.jpg"]
+  },
+  {
+    id: "clipora", title: "Clipora", category: "SaaS · Media tools", filter: "media",
+    summary: "A media downloader with a Link-in-Bio website, bringing compatible media links and a shareable digital profile into one platform.",
+    focus: "A two-part product: media downloads from supported links and personalized public pages for profiles, social accounts, websites and products.",
+    description: "The portfolio record describes profile customization, social links, branding, page analytics, public sharing and account management alongside media downloading.",
+    tags: ["JavaScript", "Node.js", "Express.js", "PostgreSQL", "Docker", "Python", "FFmpeg", "yt-dlp", "Render"],
+    features: ["Media downloads from compatible links", "Customizable profile and cover images", "Social, website and product links", "Public profile sharing and visit analytics", "Account dashboard"],
+    challenges: "Supporting multiple media platforms, combining the downloader with Link-in-Bio, processing different formats, securing URL requests and deploying the required tools in Docker.",
+    solutions: "The portfolio record describes provider routing and fallback extraction tools, URL validation, Docker packaging, public profile routes and page-view analytics.",
+    lessons: "Scalable applications need clear system boundaries; third-party integrations need ongoing testing and maintenance; URL security should be considered from the start; and Docker helps keep development and production environments consistent.",
+    live: "https://media-downloader-docker.onrender.com", github: "https://github.com/Timzee00/Media-downloader",
+    images: ["b7df7d0d-8423-40c8-91b4-2e6c72c6ba1e.jpg", "9132fe57-58a1-4dda-baa5-97cae97530b6.jpg", "3de983bf-b9bb-4346-89ec-5c8f5f25f5e8.jpg"]
   }
-};
+];
+const PROJECT_BY_ID = Object.fromEntries(PROJECTS.map((project) => [project.id, project]));
+const projectUrl = (project) => "project.html?project=" + encodeURIComponent(project.id);
+const projectImageUrl = (image) => MEDIA + image;
 
 (() => {
   const root = document.documentElement;
@@ -136,6 +166,124 @@ const PROJECTS = {
     });
   }
 
+  function createProjectPreview(project, className) {
+    const frame = document.createElement("div");
+    frame.className = "project-art project-photo " + (className || "");
+    const image = document.createElement("img");
+    image.src = projectImageUrl(project.images[0]);
+    image.alt = project.title + " project preview";
+    image.loading = "lazy";
+    image.decoding = "async";
+    frame.appendChild(image);
+    return frame;
+  }
+
+  const featuredGrid = document.querySelector("[data-featured-grid]");
+  if (featuredGrid) {
+    [PROJECT_BY_ID["nima-store"], PROJECT_BY_ID["timzee-tech-blog"]].forEach((project, index) => {
+      if (!project) return;
+      const card = document.createElement("a");
+      card.className = "feature-card" + (index === 0 ? " feature-card-large" : "");
+      card.href = projectUrl(project);
+      card.dataset.reveal = "";
+      card.appendChild(createProjectPreview(project));
+      const meta = document.createElement("div");
+      meta.className = "feature-meta";
+      const titleGroup = document.createElement("div");
+      const category = document.createElement("p");
+      category.className = "eyebrow";
+      category.textContent = project.category;
+      const title = document.createElement("h3");
+      title.textContent = project.title;
+      titleGroup.append(category, title);
+      const arrow = document.createElement("span");
+      arrow.className = "circle-arrow";
+      arrow.setAttribute("aria-hidden", "true");
+      arrow.textContent = "↗";
+      meta.append(titleGroup, arrow);
+      const description = document.createElement("p");
+      description.className = "feature-description";
+      description.textContent = project.summary;
+      card.append(meta, description);
+      featuredGrid.appendChild(card);
+    });
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      featuredGrid.querySelectorAll("[data-reveal]").forEach((element) => element.classList.add("is-visible"));
+    } else {
+      const featureObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+      featuredGrid.querySelectorAll("[data-reveal]").forEach((element) => featureObserver.observe(element));
+    }
+  }
+
+  const workGrid = document.querySelector("[data-work-grid]");
+  if (workGrid) {
+    PROJECTS.forEach((project) => {
+      const card = document.createElement("a");
+      card.className = "work-card";
+      card.href = projectUrl(project);
+      card.dataset.workCard = "";
+      card.dataset.workCategory = project.filter;
+      card.dataset.reveal = "";
+      card.append(createProjectPreview(project));
+      const meta = document.createElement("div");
+      meta.className = "work-card-meta";
+      const category = document.createElement("p");
+      category.className = "eyebrow";
+      category.textContent = project.category;
+      const title = document.createElement("h3");
+      title.textContent = project.title;
+      const action = document.createElement("span");
+      action.className = "text-link";
+      action.textContent = "View project ↗";
+      meta.append(category, title, action);
+      card.appendChild(meta);
+      workGrid.appendChild(card);
+    });
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      workGrid.querySelectorAll("[data-reveal]").forEach((element) => element.classList.add("is-visible"));
+    } else {
+      const cardObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+      workGrid.querySelectorAll("[data-reveal]").forEach((element) => cardObserver.observe(element));
+    }
+  }
+
+  const carouselRing = document.querySelector("[data-carousel-ring]");
+  if (carouselRing) {
+    PROJECTS.forEach((project) => {
+      const slide = document.createElement("article");
+      slide.className = "carousel-slide";
+      slide.appendChild(createProjectPreview(project));
+      const copy = document.createElement("div");
+      copy.className = "carousel-copy";
+      const category = document.createElement("p");
+      category.className = "eyebrow";
+      category.textContent = project.category;
+      const title = document.createElement("h3");
+      title.textContent = project.title;
+      const summary = document.createElement("p");
+      summary.textContent = project.summary;
+      const link = document.createElement("a");
+      link.className = "text-link";
+      link.href = projectUrl(project);
+      link.textContent = "View project ↗";
+      copy.append(category, title, summary, link);
+      slide.appendChild(copy);
+      carouselRing.appendChild(slide);
+    });
+  }
+
   const carousel = document.querySelector("[data-carousel-stage]");
   if (carousel) {
     const ring = carousel.querySelector("[data-carousel-ring]");
@@ -224,10 +372,22 @@ const PROJECTS = {
 
   const projectView = document.querySelector("[data-project-view]");
   if (projectView) {
-    const requested = new URLSearchParams(window.location.search).get("project") || "nima-collection";
-    const project = PROJECTS[requested];
+    const requested = new URLSearchParams(window.location.search).get("project") || "nima-store";
+    const project = PROJECT_BY_ID[requested];
     if (!project) {
-      projectView.innerHTML = '<a class="back-link" href="work.html">← All work</a><section class="page-intro"><p class="eyebrow">Project not found</p><h1>Back to<br><em>the work.</em></h1><p>This project is not in the current portfolio collection.</p><a class="button button-primary" href="work.html">View selected work ↗</a></section>';
+      const heading = projectView.querySelector("[data-project-title]");
+      if (heading) heading.textContent = "Project not found";
+      const summary = projectView.querySelector("[data-project-summary]");
+      if (summary) summary.textContent = "This project is not in the current portfolio collection.";
+      const links = projectView.querySelector("[data-project-links]");
+      if (links) {
+        const back = document.createElement("a");
+        back.className = "button button-primary";
+        back.href = "work.html";
+        back.textContent = "View selected work ↗";
+        links.appendChild(back);
+      }
+      projectView.querySelectorAll(".project-detail-grid, .project-story, .project-next").forEach((section) => { section.hidden = true; });
     } else {
       const setText = (selector, value) => {
         const element = projectView.querySelector(selector);
@@ -238,14 +398,77 @@ const PROJECTS = {
       setText("[data-project-summary]", project.summary);
       setText("[data-project-focus]", project.focus);
       setText("[data-project-description]", project.description);
-      const art = projectView.querySelector("[data-project-art]");
-      if (art) {
-        art.classList.remove("art-nima", "art-verge", "art-swisskit", "art-timzeemd");
-        art.classList.add("art-" + project.art);
-        art.setAttribute("aria-label", project.title + " visual study");
-        art.dataset.art = project.art;
-        art.innerHTML = project.visual;
+      const notes = projectView.querySelector("[data-project-notes]");
+      if (notes) {
+        [["Challenge", project.challenges], ["Approach", project.solutions], ["Lesson", project.lessons]].forEach(([label, value]) => {
+          if (!value) return;
+          const article = document.createElement("article");
+          const title = document.createElement("h3");
+          title.textContent = label;
+          const copy = document.createElement("p");
+          copy.textContent = value;
+          article.append(title, copy);
+          notes.appendChild(article);
+        });
+        if (!notes.children.length) projectView.querySelector("[data-project-notes-section]").hidden = true;
       }
+
+      const links = projectView.querySelector("[data-project-links]");
+      if (links) {
+        [["Open live project ↗", project.live], ["View source on GitHub ↗", project.github]].forEach(([label, href]) => {
+          if (!href) return;
+          const link = document.createElement("a");
+          link.className = "button button-secondary";
+          link.href = href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = label;
+          links.appendChild(link);
+        });
+      }
+
+      const media = projectView.querySelector("[data-project-media]");
+      if (media) {
+        if (project.video) {
+          const film = document.createElement("figure");
+          film.className = "project-film";
+          const video = document.createElement("video");
+          video.controls = true;
+          video.playsInline = true;
+          video.preload = "metadata";
+          video.poster = project.poster;
+          video.setAttribute("aria-label", project.title + " product film");
+          const source = document.createElement("source");
+          source.src = project.video;
+          source.type = "video/mp4";
+          video.appendChild(source);
+          const caption = document.createElement("figcaption");
+          caption.textContent = "Product film";
+          film.append(video, caption);
+          media.appendChild(film);
+        }
+        if (project.images && project.images.length) {
+          const gallery = document.createElement("div");
+          gallery.className = "project-gallery";
+          gallery.setAttribute("role", "list");
+          gallery.setAttribute("aria-label", project.title + " project images");
+          project.images.forEach((imageName, index) => {
+            const figure = document.createElement("figure");
+            figure.setAttribute("role", "listitem");
+            const image = document.createElement("img");
+            image.src = projectImageUrl(imageName);
+            image.alt = project.title + " portfolio image " + (index + 1);
+            image.loading = index === 0 ? "eager" : "lazy";
+            image.decoding = "async";
+            const caption = document.createElement("figcaption");
+            caption.textContent = "Project image " + (index + 1);
+            figure.append(image, caption);
+            gallery.appendChild(figure);
+          });
+          media.appendChild(gallery);
+        }
+      }
+
       const tags = projectView.querySelector("[data-project-tags]");
       if (tags) {
         tags.replaceChildren();
@@ -255,9 +478,20 @@ const PROJECTS = {
           tags.appendChild(item);
         });
       }
+      const features = projectView.querySelector("[data-project-features]");
+      if (features) {
+        (project.features || []).forEach((feature) => {
+          const item = document.createElement("li");
+          item.textContent = feature;
+          features.appendChild(item);
+        });
+        if (!features.children.length) projectView.querySelector("[data-project-features-section]").hidden = true;
+      }
       const contact = projectView.querySelector("[data-project-contact]");
-      if (contact) contact.href = "contact.html";
+      if (contact) contact.href = "contact.html?project=" + encodeURIComponent(project.id);
       document.title = project.title + " — Selected Work — Zee_dev";
+      const metaDescription = document.querySelector('meta[name="description"]');
+      if (metaDescription) metaDescription.content = project.summary;
     }
   }
 
