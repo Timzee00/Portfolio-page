@@ -121,7 +121,12 @@ let sx=null;const st=document.getElementById('stage');
 st.addEventListener('pointerdown',e=>sx=e.clientX);
 st.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);sx=null});
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
-let auto=setInterval(()=>go(1),4500);st.addEventListener('pointerdown',()=>clearInterval(auto),{once:true});
+let auto=null,resume=null;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function startAuto(){if(reduced||auto)return;auto=setInterval(()=>{if(!modal.open&&!document.hidden)go(1)},3200)}
+function pauseAuto(){clearInterval(auto);auto=null;clearTimeout(resume);resume=setTimeout(startAuto,6000)}
+st.addEventListener('pointerdown',pauseAuto);st.addEventListener('pointerup',pauseAuto);
+document.getElementById('next').addEventListener('click',pauseAuto);document.getElementById('prev').addEventListener('click',pauseAuto);
+startAuto();
 render();
 document.getElementById('theme').onclick=()=>{const h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('timzee-theme',h.dataset.theme)}catch(e){}};
 try{if(localStorage.getItem('timzee-theme'))document.documentElement.dataset.theme=localStorage.getItem('timzee-theme')}catch(e){}
