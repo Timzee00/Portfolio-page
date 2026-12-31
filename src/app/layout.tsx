@@ -10,19 +10,30 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://salawudeentimileyin.cv"
   ),
   title: {
-    default: "TIMZEE — Creative Developer & Designer",
+    default: "TIMZEE — Graphic Designer & Web Developer in Lagos | Salawudeen Timileyin",
     template: "%s · TIMZEE",
   },
   description:
-    "Portfolio of TIMZEE — creative developer, graphics designer, and creative technologist.",
+    "Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer & web developer, founder of Timzee Corp. Flyers, brands and websites that sell.",
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   openGraph: {
-    title: "TIMZEE — Creative Developer & Designer",
+    siteName: "TIMZEE — Salawudeen Timileyin",
+    locale: "en_NG",
+    url: "/",
+    title: "TIMZEE — Graphic Designer & Web Developer in Lagos",
     description:
-      "Portfolio of TIMZEE — creative developer, graphics designer, and creative technologist.",
+      "Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer & web developer, founder of Timzee Corp. Flyers, brands and websites that sell.",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "TIMZEE — Graphic Designer & Web Developer in Lagos",
+    description:
+      "Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer & web developer, founder of Timzee Corp.",
   },
 };
 
@@ -45,9 +56,9 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "TIMZEE",
-              jobTitle: "Creative Developer & Graphics Designer",
-              url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+              name: "Salawudeen Timileyin Ayomide", alternateName: ["TIMZEE", "Zee_dev"],
+              jobTitle: "Graphic Designer & Web Developer", email: "hello@timzee-corp.cc.cd", worksFor: { "@type": "Organization", name: "Timzee Corp", url: "https://timzee-corp.netlify.app" }, sameAs: ["https://share.google/4QSObGwgGunRN3llb", "https://share.google/Utq1HDeg6E3AzAFCC", "https://timzee-corp.netlify.app", "https://github.com/Timzee00"],
+              url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://salawudeentimileyin.cv",
             }),
           }}
         />

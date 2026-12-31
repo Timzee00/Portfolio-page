@@ -1,99 +1,269 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zee_dev designs and builds websites, software, 3D and motion experiences with clarity and craft.">
-  <meta name="theme-color" content="#100e0b">
-  <meta property="og:title" content="Zee_dev — Digital work built with quiet power">
-  <meta property="og:description" content="Selected work by Timileyin Salawudeen: websites, software, 3D and motion.">
-  <title>Zee_dev — Websites, 3D & Motion</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" href="https://github.com/Timzee00.png?size=64">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script>document.documentElement.classList.add('js');try{var savedTheme=localStorage.getItem('zee-theme');if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme}catch(error){}</script>
-  <script src="script.js?v=5" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Zee_dev home"><span class="brand-mark">Z</span><span>Zee_dev</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span class="menu-lines" aria-hidden="true"></span><span class="sr-only">Open navigation</span></button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-primary-nav>
-      <a href="work.html">Work</a>
-      <a href="about.html">Studio</a>
-      <a href="contact.html">Contact</a>
-      <a class="nav-cta" href="contact.html">Start a project <span aria-hidden="true">↗</span></a>
-    </nav>
-    <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle><span class="theme-glyph" aria-hidden="true">◐</span></button>
-  </header>
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIMZEE — Graphic Designer &amp; Web Developer in Lagos | Salawudeen Timileyin</title>
+<link rel="icon" href="media/design-logo.svg"><meta name="description" content="Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer &amp; web developer, founder of Timzee Corp. Flyers from ₦5,000, websites &amp; brands that sell."/>
+<style>
+:root{--bg:#14110d;--panel:#1e1a14;--ink:#f5efe4;--mut:#b8ab94;--acc:#f59e0b;--acc2:#ff7a1a;--line:#ffffff22;--card:#241e16}
+[data-theme=light]{--bg:#f6f1e7;--panel:#fffaf0;--ink:#1c1710;--mut:#6b5d49;--line:#0000001f;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;overflow-x:hidden}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 20px}
+#loader{position:fixed;inset:0;background:#14110d;color:#f5efe4;display:grid;place-items:center;z-index:50;transition:.6s}#loader.done{opacity:0;pointer-events:none}
+#loader b{font-size:42px;letter-spacing:.18em}#loader i{display:block;height:3px;background:var(--acc);animation:load 1s ease forwards;margin-top:14px}@keyframes load{from{width:0}to{width:180px}}
+header{position:sticky;top:0;backdrop-filter:blur(14px);background:var(--bg);z-index:20;border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}nav .links{display:flex;gap:22px}nav a{text-decoration:none;font-weight:600}
+.logo{font-weight:900;letter-spacing:.14em}.logo span{color:var(--acc)}button{cursor:pointer}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{padding:84px 0 50px}.eyebrow{color:var(--acc);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(52px,10vw,118px);line-height:.92;margin:14px 0}h1 em{color:var(--acc);font-style:normal}
+h2{font-size:clamp(34px,6vw,62px);line-height:1;margin:10px 0 14px}.lead{color:var(--mut);font-size:19px;max-width:680px;line-height:1.6}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.orbit{aspect-ratio:1;border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 30% 20%,#f59e0b55,transparent 45%),var(--panel);display:grid;place-items:center;transform:perspective(900px) rotateY(-8deg) rotateX(4deg);animation:float 6s ease-in-out infinite}
+.orbit div{text-align:center}.orbit strong{font-size:88px;color:var(--acc)}@keyframes float{50%{transform:perspective(900px) rotateY(6deg) translateY(-12px)}}
+section{padding:72px 0}.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;white-space:nowrap;font-weight:900;letter-spacing:.12em}
+.marquee div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.stage{perspective:1400px;height:520px;position:relative;touch-action:pan-y;cursor:grab;user-select:none}
+.stage:active{cursor:grabbing}.track{position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none}
+.card{position:absolute;left:50%;top:26px;width:min(430px,82vw);margin-left:calc(min(430px,82vw) / -2);background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 70px #0008;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s}
+.card img{width:100%;height:230px;object-fit:cover;display:block;background:#333}.card .b{padding:20px}.card h3{margin:4px 0;font-size:26px}.card p{color:var(--mut);line-height:1.55}
+.tag{color:var(--acc);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.card a{font-weight:800;color:var(--acc)}
+.controls{display:flex;gap:12px;justify-content:center;align-items:center}.controls button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}.tile b{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.in{opacity:1;transform:none}
+form{display:grid;gap:14px;max-width:680px}input,select,textarea{padding:15px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;width:100%}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--mut)}
+@media(max-width:760px){nav .links{display:none}.hero-grid,.grid{grid-template-columns:1fr}.stage{height:500px}.hero{padding-top:48px}.orbit{max-width:340px;margin:auto;width:100%}}
+.orbit{overflow:hidden;padding:0}.orbit img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;opacity:0;transition:opacity 1.2s ease}.orbit img.on{opacity:1}.orbit{position:relative}
+.orbit .cap{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;background:#14110dcc;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:12px 16px;color:#f5efe4;text-align:left}.orbit .cap b{color:var(--acc);letter-spacing:.1em}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid var(--line)}
+.badge.live{color:#22c55e}.badge.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
+.badge.soon{color:var(--acc)}@keyframes pulse{50%{opacity:.35}}
+.card{cursor:pointer}.card .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#modal{position:fixed;inset:0;z-index:60;display:none;background:#000c;backdrop-filter:blur(6px);padding:18px}
+#modal.open{display:grid;place-items:center}
+.sheet{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:24px;width:min(1080px,100%);max-height:92vh;overflow:auto}
+.sheet header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px;background:var(--panel);border-bottom:1px solid var(--line);z-index:2}
+.sheet h3{margin:0;font-size:26px}.sheet .body{padding:20px}
+.framewrap{position:relative;height:min(62vh,640px);border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+.framewrap iframe{width:100%;height:100%;border:0;background:#fff}
+.framewrap img.shot{width:100%;height:100%;object-fit:cover;object-position:top}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:#f5efe4;background:#14110d;font-weight:800;letter-spacing:.08em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}.muted{color:var(--mut);line-height:1.6}
+@media(max-width:760px){.framewrap{height:58vh}#modal{padding:8px}}
 
-  <main id="main" data-page="home">
-    <section class="hero wrap">
-      <div class="hero-copy" data-reveal>
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Independent digital practice</p>
-        <h1>Digital work<br><em>built with</em><br><span>quiet power.</span></h1>
-        <p class="hero-intro">I’m Timileyin — aka Zee_dev. I shape useful websites and software, then bring ideas to life with considered 3D and motion.</p>
-        <div class="button-row">
-          <a class="button button-primary" href="work.html">Explore selected work <span aria-hidden="true">↗</span></a>
-          <a class="button button-outline" href="about.html">How I work</a>
-        </div>
-        <p class="hero-note">Websites <span>·</span> Software <span>·</span> 3D <span>·</span> Motion</p>
-      </div>
+.card video{width:100%;height:230px;object-fit:cover;display:block;background:#111}
+.spinwrap{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 50% 45%,#f59e0b22,transparent 55%),var(--panel);padding:34px 0 18px}
+.spinwrap:before,.spinwrap:after{content:"";position:absolute;left:50%;top:46%;width:620px;height:620px;border:1px solid #f59e0b44;border-radius:50%;transform:translate(-50%,-50%) rotateX(68deg);pointer-events:none}
+.spinwrap:after{width:460px;height:460px;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(28deg)}
+.spinstage{perspective:1300px;height:500px;position:relative;touch-action:pan-y;cursor:grab;user-select:none}
+.dcard{position:absolute;left:50%;top:8px;width:min(300px,68vw);height:430px;margin-left:calc(min(300px,68vw)/-2);border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 34px 80px #000a;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s;background:#111;cursor:pointer}
+.dcard img{width:100%;height:100%;object-fit:cover;display:block}.dcard .dl{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;background:linear-gradient(transparent,#000d);color:#fff}.dcard .dl b{font-family:Georgia,serif;font-size:28px;font-weight:500}.dcard .dl span{display:block;color:#f5c27a;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800}.filters button.on{background:var(--acc);color:#1a1206}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{border:1px solid var(--line);background:var(--panel);padding:11px 15px;border-radius:999px;font-weight:700}.skills b{color:var(--acc)}
+#lightbox{position:fixed;inset:0;z-index:70;display:none;background:#000e;padding:18px}#lightbox.open{display:grid;place-items:center}#lightbox figure{margin:0;max-width:min(860px,100%);text-align:center}#lightbox img{max-width:100%;max-height:76vh;border-radius:20px}#lightbox figcaption{color:#f5efe4;margin:14px 0}
+@media(max-width:760px){.spinstage{height:470px}.dcard{height:400px}}
 
-      <div class="hero-visual" data-reveal>
-        <div class="hero-scene" data-hero-scene role="img" aria-label="A warm, layered 3D study with floating panels and orbiting rings">
-          <div class="scene-grid"></div>
-          <div class="scene-glow"></div>
-          <div class="scene-orbit scene-orbit-one"></div>
-          <div class="scene-orbit scene-orbit-two"></div>
-          <div class="scene-core"><span>ZD</span><i>Design<br>in motion</i></div>
-          <div class="scene-panel scene-panel-a"><small>001 / DIGITAL</small><strong>Built for<br>real people.</strong><span class="panel-rule"></span></div>
-          <div class="scene-panel scene-panel-b"><small>002 / VISUAL</small><strong>Made to<br>stay with you.</strong><span class="panel-spark">✳</span></div>
-          <div class="scene-label"><span>Ideas into experience</span><span>NG · 2026</span></div>
-        </div>
-        <p class="visual-caption"><span>01</span> A little structure. A little movement. A lot of intent.</p>
-      </div>
-      <a class="scroll-cue" href="#selected-work"><span class="scroll-line"></span> Scroll to explore</a>
-    </section>
+/* Mobile viewport fit + polish */
+html,body{overflow-x:clip;max-width:100vw}#work,#design{overflow:hidden}.stage,.spinstage{overflow:visible}
+img,video{max-width:100%}body{width:100%}
+@media(max-width:760px){
+ .wrap{padding:0 16px}section{padding:48px 0}.hero{padding:36px 0 30px}
+ h1{font-size:clamp(44px,13.5vw,58px)}h2{font-size:clamp(32px,9vw,42px)}.lead{font-size:16px}
+ nav{padding:12px 0}.logo{font-size:15px}nav .btn{padding:11px 16px;min-height:44px}
+ .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+ .stage{height:480px}.card{width:min(340px,88vw);margin-left:calc(min(340px,88vw)/-2);top:10px}
+ .card img,.card video{height:190px}.card .b{padding:16px}.card h3{font-size:22px}.card p{font-size:14px}
+ .spinwrap{border-radius:24px;padding:22px 0 12px}.spinstage{height:440px}
+ .dcard{width:min(260px,72vw);height:380px;margin-left:calc(min(260px,72vw)/-2)}
+ .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}.filters button{min-height:44px;white-space:nowrap}
+ .controls button{width:52px;height:52px}.tile{padding:20px}
+ input,select,textarea{font-size:16px;min-height:52px}
+ .orbit{border-radius:24px}.marquee{font-size:13px}
+ footer{font-size:14px;line-height:1.9}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style><link rel="canonical" href="https://salawudeentimileyin.cv/v2/"/><meta name="robots" content="index,follow,max-image-preview:large"/><meta property="og:type" content="website"/><meta property="og:site_name" content="TIMZEE"/><meta property="og:locale" content="en_NG"/><meta property="og:title" content="TIMZEE — Graphic Designer &amp; Web Developer in Lagos | Salawudeen Timileyin"/><meta property="og:description" content="Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer &amp; web developer, founder of Timzee Corp. Flyers from ₦5,000, websites &amp; brands that sell."/><meta property="og:url" content="https://salawudeentimileyin.cv/v2/"/><meta property="og:image" content="https://github.com/Timzee00.png?size=800"/><meta property="og:image:alt" content="Salawudeen Timileyin (TIMZEE) portrait"/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="TIMZEE — Graphic Designer &amp; Web Developer in Lagos | Salawudeen Timileyin"/><meta name="twitter:description" content="Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer &amp; web developer, founder of Timzee Corp. Flyers from ₦5,000, websites &amp; brands that sell."/><meta name="twitter:image" content="https://github.com/Timzee00.png?size=800"/><meta name="twitter:image:alt" content="Salawudeen Timileyin (TIMZEE) portrait"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://salawudeentimileyin.cv/v2/#webpage","url":"https://salawudeentimileyin.cv/v2/","name":"TIMZEE — Graphic Designer & Web Developer in Lagos | Salawudeen Timileyin","description":"Salawudeen Timileyin Ayomide (TIMZEE), Lagos graphic designer & web developer, founder of Timzee Corp. Flyers from ₦5,000, websites & brands that sell.","isPartOf":{"@id":"https://salawudeentimileyin.cv/#website"},"about":{"@id":"https://salawudeentimileyin.cv/#person"}},{"@type":"WebSite","@id":"https://salawudeentimileyin.cv/#website","name":"TIMZEE — Salawudeen Timileyin","url":"https://salawudeentimileyin.cv/","inLanguage":"en-NG","author":{"@id":"https://salawudeentimileyin.cv/#person"}},{"@type":"Person","@id":"https://salawudeentimileyin.cv/#person","name":"Salawudeen Timileyin Ayomide","alternateName":["TIMZEE","Zee_dev"],"jobTitle":"Graphic Designer & Web Developer","url":"https://salawudeentimileyin.cv","email":"hello@timzee-corp.cc.cd","image":"https://github.com/Timzee00.png?size=800","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"worksFor":{"@type":"Organization","name":"Timzee Corp","url":"https://timzee-corp.netlify.app"},"knowsAbout":["Graphic design","Flyer design","Website design","Brand design","Software","AI automation"],"sameAs":["https://share.google/4QSObGwgGunRN3llb","https://share.google/Utq1HDeg6E3AzAFCC","https://timzee-corp.netlify.app","https://github.com/Timzee00","https://creet.name.ng/u/timzee"]},{"@type":["Organization","LocalBusiness"],"@id":"https://salawudeentimileyin.cv/#business","name":"Timzee Corp","url":"https://timzee-corp.netlify.app","email":"hello@timzee-corp.cc.cd","telephone":"+2349060512980","priceRange":"₦5,000+","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"areaServed":"Nigeria","founder":{"@id":"https://salawudeentimileyin.cv/#person"},"sameAs":["https://share.google/4QSObGwgGunRN3llb"]}]}</script></head><body>
+<div id="loader"><div><b>TIM<span style="color:#f59e0b">ZEE</span></b><i></i></div></div>
+<header><div class="wrap"><nav><a class="logo" href="#">TIM<span>ZEE</span></a>
+<div class="links"><a href="#work">Websites</a><a href="#design">Design</a><a href="#skills">Skills</a><a href="/blog">Journal</a><a href="#about">About</a><a href="#process">Process</a><a href="#quote">Start a project</a></div>
+<div><button id="theme" class="btn ghost" aria-label="Toggle theme">◐</button> <a class="btn" href="#quote">Hire me</a></div></nav></div></header>
+<main>
+<div class="wrap hero"><div class="hero-grid"><div>
+<p class="eyebrow">Available for new projects · Lagos, Nigeria</p>
+<h1>Building ideas into <em>digital experiences.</em></h1>
+<p class="lead">I'm Salawudeen Timileyin — TIMZEE, also Zee_dev. Designer first, developer by curiosity, founder of Timzee Corp. I design and build websites, brands and software people can actually use.</p>
+<p><a class="btn" href="#work">See the work</a> <a class="btn ghost" href="https://wa.me/2349060512980">WhatsApp me</a></p>
+<p class="lead" style="font-size:15px">Flyer design from ₦5,000 · Landing page from ₦80,000 on CREET</p>
+</div><div class="orbit" id="heroPics" aria-label="Photos of Timzee">
+<img class="on" id="picDb" src="https://gqriyxxwycyvnfseleuj.supabase.co/storage/v1/object/public/portfolio-media/avatar/44e9a44f-61cc-4267-aacc-f3ff7cc410a6.svg" alt="Salawudeen Timileyin (Timzee) portrait" onerror="this.onerror=null;this.src='https://github.com/Timzee00.png?size=800'">
+<img src="https://github.com/Timzee00.png?size=800" alt="Timzee portrait" onerror="this.onerror=null;this.src='https://gqriyxxwycyvnfseleuj.supabase.co/storage/v1/object/public/portfolio-media/avatar/44e9a44f-61cc-4267-aacc-f3ff7cc410a6.svg'">
+<div class="cap"><b>TIMZEE</b><br>Websites · 3D · Motion — Design × Code</div></div></div></div>
+<div class="marquee"><div>WEBSITES ✦ BRAND DESIGN ✦ SOFTWARE ✦ MOTION ✦ AI / AUTOMATION ✦ WEBSITES ✦ BRAND DESIGN ✦ SOFTWARE ✦ MOTION ✦ AI / AUTOMATION ✦&nbsp;</div></div>
+<section id="work" class="wrap"><h2>Websites</h2>
+<div class="stage" id="stage" aria-label="3D project carousel, drag to spin"><div class="track" id="track"></div></div>
+<div class="controls"><button id="prev" aria-label="Previous project">←</button><span id="count"></span><button id="next" aria-label="Next project">→</button></div></section>
+<section id="about" class="wrap reveal"><p class="eyebrow">About</p><h2>Design came first.</h2>
+<p class="lead">Started with CorelDRAW creating graphics, then taught myself HTML, CSS and JavaScript to build the interfaces I imagined. Computer Science student (HND, Software Development), three years designing, building real products — from client shops to an open-world Lagos game.</p>
+<div class="grid">
+<div class="tile"><b>01</b><h3>Design</h3><p>Brand identity, flyers and interfaces in CorelDRAW — picture-led, clean, made to sell.</p></div>
+<div class="tile"><b>02</b><h3>Web &amp; software</h3><p>Responsive websites and practical products with HTML, CSS, JavaScript and modern tooling.</p></div>
+<div class="tile"><b>03</b><h3>3D &amp; motion</h3><p>Dimensional visuals and movement that make a digital experience feel alive.</p></div></div></section>
+<section id="design" class="wrap reveal"><p class="eyebrow">Design</p><h2>Design in motion.</h2>
+<p class="lead">Flyers, logos and brand work — drag to spin the display, tap a piece to see it big.</p>
+<div class="filters" id="dfilters"></div>
+<div class="spinwrap"><div class="spinstage" id="dstage" aria-label="Drag to spin design display"></div>
+<div class="controls"><button id="dprev" aria-label="Previous design">←</button><span id="dcount"></span><button id="dnext" aria-label="Next design">→</button></div>
+<p class="muted" style="text-align:center">Drag to spin the display</p></div>
+<p style="margin-top:20px"><a class="btn" href="https://wa.me/2349060512980?text=Hello%20Timzee%2C%20I%20want%20a%20flyer%20design%20(%E2%82%A65%2C000)">Order a flyer — ₦5,000</a></p></section>
+<section id="skills" class="wrap reveal"><p class="eyebrow">Skills</p><h2>What I work with.</h2><div class="skills" id="skillList"><span><b>Design</b> · CorelDRAW</span><span><b>Design</b> · UI Design</span><span><b>Frontend</b> · HTML</span><span><b>Frontend</b> · CSS</span><span><b>Frontend</b> · JavaScript</span><span><b>Frontend</b> · Next.js</span><span><b>Backend</b> · Node.js</span><span><b>Backend</b> · Supabase</span><span><b>Tools</b> · Git</span></div></section>
+<section id="journal" class="wrap reveal"><p class="eyebrow">Journal</p><h2>Notes from the build.</h2><div class="grid" id="blogList"><div class="tile"><b>Journal</b><h3>Why I never fully separate design from code</h3><p><a href="/blog/why-i-pair-design-and-code">Read →</a></p></div><div class="tile"><b>Journal</b><h3>Automating the reports nobody wanted to write</h3><p><a href="/blog/automating-the-boring-reports">Read →</a></p></div></div>
+<p><a class="btn ghost" href="/blog">Read the journal</a> <a class="btn ghost" href="/classic">Classic portfolio</a></p></section>
+<section id="process" class="wrap reveal"><p class="eyebrow">Process</p><h2>Built in layers.</h2><div class="grid">
+<div class="tile"><b>Layer one</b><h3>The idea</h3><p>Goals, audience and one clear message before a pixel is polished.</p></div>
+<div class="tile"><b>Layer two</b><h3>The build</h3><p>Solid structure, polished surfaces, motion that feels intentional.</p></div>
+<div class="tile"><b>Layer three</b><h3>The launch</h3><p>Tested on real phones, tuned for speed, then shipped live.</p></div></div></section>
+<section id="quote" class="wrap reveal"><p class="eyebrow">Start a project</p><h2>Tell me what you're building.</h2>
+<p class="lead">Fill this in and it prepares a WhatsApp message — send it in one tap. Prefer email? <a href="mailto:hello@timzee-corp.cc.cd">hello@timzee-corp.cc.cd</a></p>
+<form id="quoteForm"><input name="name" required placeholder="Your name"><select name="type"><option>Website / landing page</option><option>Flyer / brand design</option><option>Web app / software</option><option>3D / motion</option><option>Something else</option></select>
+<textarea name="details" required rows="4" placeholder="What are you building?"></textarea><button class="btn" type="submit">Prepare my request on WhatsApp</button></form></section>
+</main>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="sheet">
+<header><div><span id="mBadge"></span><h3 id="mTitle"></h3></div><button id="mClose" class="btn ghost" aria-label="Close">✕ Close</button></header>
+<div class="body"><div class="framewrap" id="mFrame"></div><p class="muted" id="mDesc"></p><div class="actions" id="mActions"></div></div>
+</div></div>
+<div id="lightbox" role="dialog" aria-modal="true"><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><button class="btn" id="lbClose">Close</button></figure></div><footer><div class="wrap"><b>TIMZEE</b> · Salawudeen Timileyin · <a href="https://salawudeentimileyin.cv">salawudeentimileyin.cv</a><br>
+<a href="https://github.com/Timzee00">GitHub</a> · <a href="https://www.linkedin.com/in/timzee-corp-427787458/">LinkedIn</a> · <a href="https://instagram.com/timzeecorp">Instagram @timzeecorp</a> · <a href="https://creet.name.ng/u/timzee">CREET</a> · <a href="https://share.google/4QSObGwgGunRN3llb" target="_blank" rel="noopener">Timzee Corp on Google</a> · <a href="https://g.page/r/Ccbc-RTMPyL8ECE/review" target="_blank" rel="noopener">Review on Google</a> · © 2026 Timzee Corp · <a href="/admin/login">Admin</a></div></footer>
+<script>
+const M="https://gqriyxxwycyvnfseleuj.supabase.co/storage/v1/object/public/portfolio-media/projects/";
+const P=[
+{t:"NIMA COLLECTION",c:"E-commerce · Retail",d:"Nigerian online mini-store: catalogue, checkout, WhatsApp ordering, staff control room.",u:"https://nimastore.vercel.app",img:"media/nima.svg"},
+{t:"Delixious",c:"Food ordering · Marketplace",d:"Multi-restaurant ordering platform with menu approval and dispatch OTP delivery.",u:"https://delixious.netlify.app",img:"media/delixious.svg",vid:"delixious"},
+{t:"Blipmood",c:"Community · Social",d:"Community platform: feed, messaging, communities, short video, creator tools, marketplace.",u:"https://timzee-tech-blog.pages.dev",embed:false,img:"media/blipmood.svg",vid:"blipmood"},
+{t:"Clipora",c:"SaaS · Media tools",d:"Media downloader plus Link-in-Bio pages in one platform.",u:"https://media-downloader-docker.onrender.com",img:"media/clipora.svg"},
+{t:"The Pulpit",c:"AI · Scripture study",d:"Prompt builder that turns a topic into a structured sermon and Bible-study experience.",u:"https://the-pulpit.netlify.app/",embed:false,img:"media/pulpit.svg",vid:"the-pulpit"},
+{t:"Lagos Hustle",c:"Game · Open world",d:"Nigerian open-world life-sim in the browser: drive, work, live in a living Lagos.",u:"https://lagos-hustle-zeta.vercel.app",img:"media/lagos.svg"},
+{t:"PDF Exam Practice",c:"EdTech · AI",d:"Upload a course PDF, get CBT practice questions, flashcards and revision games.",u:"https://pdf-exam-practice.pages.dev",embed:false,img:"media/pdfexam.svg"},
+{t:"Connecta",c:"Social app · Demo",d:"Social app demo built locally — not deployed yet, so there is no live link to open. Screens and case study coming when it ships.",u:"",img:"media/connecta.svg"},
+{t:"Veyra",c:"Creator platform",d:"Creator platform build — live preview recorded from the real site build.",u:"",img:"media/veyra.svg",vid:"veyra"},
+{t:"Oakwell Academy",c:"Education · School site",d:"School website for Oakwell Academy.",u:"https://oakwell-academy.vercel.app",img:"media/oakwell.svg",vid:"oakwell-academy"}];
+const track=document.getElementById('track');let idx=0;
+function badge(p){return p.u?'<span class="badge live"><i></i>Live</span>':'<span class="badge soon">In progress · No live link yet</span>'}
+P.forEach((p,i)=>{const el=document.createElement('article');el.className='card';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label','Open '+p.t);
+el.onclick=()=>{if(i!==idx){idx=i;render()}else openProject(p)};
+el.onkeydown=e=>{if(e.key==='Enter')openProject(p)};
+el.innerHTML=(p.vid?'<video muted loop playsinline autoplay preload="metadata" poster="'+p.img+'" data-vid="'+p.vid+'" aria-label="'+p.t+' site preview video"></video>':'<img loading="lazy" src="'+p.img+'" alt="'+p.t+' real site preview">')+
+'<div class="b"><div class="row"><span class="tag">'+p.c+'</span>'+badge(p)+'</div><h3>'+p.t+'</h3><p>'+p.d+'</p><a href="#" onclick="event.preventDefault()">'+(p.u?'Tap to use it inside ↗':'Tap to view case study ↗')+'</a></div>';track.appendChild(el)});
+const cards=[...track.children];
+function render(){cards.forEach((el,i)=>{let o=i-idx;if(o>P.length/2)o-=P.length;if(o<-P.length/2)o+=P.length;
+el.style.transform='translateX('+(o*62)+'%) translateZ('+(-Math.abs(o)*260)+'px) rotateY('+(o*-38)+'deg) scale('+(o===0?1:.88)+')';
+el.style.opacity=Math.abs(o)>2?0:1;el.style.zIndex=10-Math.abs(o);el.style.pointerEvents=o===0?'auto':'none'});
+document.getElementById('count').textContent=(idx+1)+" / "+P.length}
+const go=d=>{idx=(idx+d+P.length)%P.length;render()};
+document.getElementById('next').onclick=()=>go(1);document.getElementById('prev').onclick=()=>go(-1);
+let sx=null;const st=document.getElementById('stage');
+st.addEventListener('pointerdown',e=>sx=e.clientX);
+st.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>40)go(dx<0?1:-1);sx=null});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+let auto=null,resume=null;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function startAuto(){if(reduced||auto)return;auto=setInterval(()=>{if(!modal.open&&!document.hidden)go(1)},3200)}
+function pauseAuto(){clearInterval(auto);auto=null;clearTimeout(resume);resume=setTimeout(startAuto,6000)}
+st.addEventListener('pointerdown',pauseAuto);st.addEventListener('pointerup',pauseAuto);
+document.getElementById('next').addEventListener('click',pauseAuto);document.getElementById('prev').addEventListener('click',pauseAuto);
+startAuto();
+render();
+document.getElementById('theme').onclick=()=>{const h=document.documentElement;h.dataset.theme=h.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('timzee-theme',h.dataset.theme)}catch(e){}};
+try{if(localStorage.getItem('timzee-theme'))document.documentElement.dataset.theme=localStorage.getItem('timzee-theme')}catch(e){}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('quoteForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+const msg="Hello Timzee, I'm "+f.get('name')+". I need: "+f.get('type')+". "+f.get('details');
+open('https://wa.me/2349060512980?text='+encodeURIComponent(msg),'_blank')};
+const modal=document.getElementById('modal');
+function openProject(p){
+ document.getElementById('mTitle').textContent=p.t;
+ document.getElementById('mBadge').innerHTML=badge(p);
+ document.getElementById('mDesc').textContent=p.d+(p.u&&p.embed===false?' This site blocks embedding (X-Frame-Options), so it cannot run inside the portfolio — open it live instead.':'')+(!p.u?' No live link yet — this is shown as a case study, not a live site.':'');
+ const f=document.getElementById('mFrame'),a=document.getElementById('mActions');a.innerHTML='';
+ if(p.u&&p.embed!==false){
+   f.innerHTML='<div class="loading">Loading live site…</div>';
+   const ifr=document.createElement('iframe');ifr.title=p.t+' live preview';ifr.loading='lazy';
+   ifr.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms allow-popups');
+   ifr.src=p.u;ifr.onload=()=>{const l=f.querySelector('.loading');if(l)l.remove()};
+   f.appendChild(ifr);
+ }else{
+   f.innerHTML=p.vid?'<video class="shot" style="width:100%;height:100%;object-fit:cover" muted loop playsinline autoplay controls poster="'+p.img+'" data-vid="'+p.vid+'"></video>':'<img class="shot" src="'+p.img+'" alt="'+p.t+' real site preview">';
+ }
+ if(p.u){const b=document.createElement('a');b.className='btn';b.href=p.u;b.target='_blank';b.rel='noopener';b.textContent='Open live site ↗';a.appendChild(b)}
+ const w=document.createElement('a');w.className='btn ghost';w.href='https://wa.me/2349060512980?text='+encodeURIComponent('Hello Timzee, I saw '+p.t+' on your portfolio. I want something like it.');w.target='_blank';w.rel='noopener';w.textContent='I want something like this';a.appendChild(w);
+ modal.classList.add('open');document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');document.getElementById('mFrame').innerHTML='';document.body.style.overflow=''}
+document.getElementById('mClose').onclick=closeModal;
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+/* Hero pics crossfade */
+const pics=[...document.querySelectorAll('#heroPics img')];let pi=0;
+if(pics.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{pics[pi].classList.remove('on');pi=(pi+1)%pics.length;pics[pi].classList.add('on')},4200);
+/* Database: Supabase (same project as classic portfolio). Publishable/anon key is public by design (RLS protects writes);
+   paste it in SUPABASE_ANON_KEY below — from Supabase Dashboard > Settings > API, or Netlify env NEXT_PUBLIC_SUPABASE_ANON_KEY.
+   Until then, and whenever the DB is asleep/unreachable, the built-in verified data above is used so the site is never blank. */
+const SUPABASE_URL='https://gqriyxxwycyvnfseleuj.supabase.co';
+const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imdxcml5eHh3eWN5dm5mc2VsZXVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ3NDI5NTMsImV4cCI6MjEwMDMxODk1M30.152IApo9YlO-pCOQJirVFpCZlXzJBKVdDFhZMPtMFgA'; /* publishable anon key, RLS public-read */
+async function loadFromDatabase(){
+ if(!SUPABASE_ANON_KEY){console.info('[portfolio] DB key not set yet — using built-in verified data. Images/pics already load from Supabase Storage.');return}
+ try{
+  const h={apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY};
+  const [pr,st]=await Promise.all([
+   fetch(SUPABASE_URL+'/rest/v1/projects?select=title,summary,category,live_url,thumbnail_url&status=eq.published&order=sort_order.asc',{headers:h}),
+   fetch(SUPABASE_URL+'/rest/v1/site_settings?select=avatar_url&id=eq.true',{headers:h})]);
+  if(!pr.ok)throw new Error('projects '+pr.status);
+  const rows=await pr.json();
+  rows.forEach(r=>{const p=P.find(x=>x.t.toLowerCase()===String(r.title).toLowerCase());if(p){if(r.live_url)p.u=r.live_url;if(r.summary)p.d=r.summary}});
+  if(st.ok){const srow=(await st.json())[0];if(srow&&srow.avatar_url)document.getElementById('picDb').src=srow.avatar_url}
+  console.info('[portfolio] Loaded '+rows.length+' projects from Supabase database.');
+ }catch(e){console.warn('[portfolio] Database asleep/unreachable — built-in data shown instead.',e)}
+}
 
-    <section class="intro-strip wrap" aria-label="Practice summary" data-reveal>
-      <p>Independent by design</p><span aria-hidden="true">✳</span><p>Thoughtful from first sketch to final build</p><span aria-hidden="true">✳</span><p>Made to work beautifully</p>
-    </section>
-
-    <section class="section wrap" id="selected-work">
-      <div class="section-heading" data-reveal>
-        <div><p class="eyebrow">Selected work</p><h2>Ideas made<br><em>tangible.</em></h2></div>
-        <a class="text-link" href="work.html">View all work <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="featured-grid" data-featured-grid></div>
-    </section>
-
-    <section class="section process-preview">
-      <div class="wrap process-preview-inner" data-reveal>
-        <div><p class="eyebrow">From first thought to launch</p><h2>Good work gets<br><em>better in the details.</em></h2></div>
-        <a class="button button-outline" href="about.html">See the process <span aria-hidden="true">↗</span></a>
-        <ol class="process-steps">
-          <li><span>01</span><div><h3>Listen</h3><p>Get clear on the people, problem and ambition.</p></div></li>
-          <li><span>02</span><div><h3>Shape</h3><p>Find the right structure, look and feel.</p></div></li>
-          <li><span>03</span><div><h3>Make</h3><p>Build, refine and prepare the work to meet the world.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="closing-band wrap" data-reveal>
-      <p class="eyebrow">Have something in mind?</p>
-      <div class="closing-row"><h2>Let’s make it<br><em>mean something.</em></h2><a class="button button-primary" href="contact.html">Start a project <span aria-hidden="true">↗</span></a></div>
-    </section>
-  </main>
-
-  <footer class="site-footer wrap">
-    <a class="brand footer-brand" href="index.html"><span class="brand-mark">Z</span><span>Zee_dev</span></a>
-    <p>Independent digital work by Timileyin Salawudeen.</p>
-    <div class="footer-links"><a href="mailto:timzeegraphics@gmail.com">Email</a><a href="https://github.com/Timzee00" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/salawudeen-timileyin-80a795374/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://x.com/Salawudeen6002" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://wa.me/2349167151683?text=Hi%20Timzee%2C%20I%20got%20your%20contact%20from%20your%20portfolio." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
-    <small>© <span data-year>2026</span> Zee_dev</small>
-  </footer>
-</body>
-</html>
+/* Design spin display — same drag-to-spin movement as Zee_dev sample */
+const D=[
+{t:"Christmas Flyer",c:"Flyer",img:"media/design-christmas.svg"},
+{t:"Flyer Design Cover",c:"Flyer",img:"media/design-flyer-cover.svg"},
+{t:"Flyer Gallery",c:"Social",img:"media/design-flyer-gallery.svg"},
+{t:"Timzee Corp Logo",c:"Logo",img:"media/design-logo.svg"},
+{t:"Clipora Logo",c:"Logo",img:"media/design-clipora-logo.svg"}];
+let dlist=D,didx=0;const dstage=document.getElementById('dstage');
+function drawDesign(){dstage.innerHTML='';dlist.forEach((d,i)=>{const el=document.createElement('article');el.className='dcard';el.tabIndex=0;
+el.innerHTML='<img loading="lazy" src="'+d.img+'" alt="'+d.t+' design by Timzee"><div class="dl"><span>'+d.c+'</span><b>'+d.t+'</b></div>';
+el.onclick=()=>{if(i!==didx){didx=i;drawDesign()}else openLightbox(d)};
+el.onkeydown=e=>{if(e.key==='Enter')openLightbox(d)};dstage.appendChild(el)});
+[...dstage.children].forEach((el,i)=>{let o=i-didx;if(o>dlist.length/2)o-=dlist.length;if(o<-dlist.length/2)o+=dlist.length;
+el.style.transform='translateX('+(o*78)+'%) translateZ('+(-Math.abs(o)*300)+'px) rotateY('+(o*-42)+'deg) scale('+(o===0?1:.9)+')';
+el.style.opacity=Math.abs(o)>2?0:1;el.style.zIndex=10-Math.abs(o);el.style.pointerEvents=o===0?'auto':'none'});
+document.getElementById('dcount').textContent=dlist.length?(didx+1)+' / '+dlist.length:''}
+const dgo=d=>{if(dlist.length){didx=(didx+d+dlist.length)%dlist.length;drawDesign()}};
+document.getElementById('dnext').onclick=()=>dgo(1);document.getElementById('dprev').onclick=()=>dgo(-1);
+let dsx=null;dstage.addEventListener('pointerdown',e=>dsx=e.clientX);
+dstage.addEventListener('pointerup',e=>{if(dsx===null)return;const dx=e.clientX-dsx;if(Math.abs(dx)>40)dgo(dx<0?1:-1);dsx=null});
+const cats=['All',...new Set(D.map(d=>d.c))];const df=document.getElementById('dfilters');
+cats.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;if(i===0)b.className='on';
+b.onclick=()=>{[...df.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');dlist=c==='All'?D:D.filter(d=>d.c===c);didx=0;drawDesign()};df.appendChild(b)});
+drawDesign();
+if(!reduced)setInterval(()=>{if(!document.hidden&&!document.getElementById('lightbox').classList.contains('open'))dgo(1)},3800);
+function openLightbox(d){document.getElementById('lbImg').src=d.img;document.getElementById('lbImg').alt=d.t;
+document.getElementById('lbCap').textContent=d.t+' · '+d.c+' · by Timzee — flyer from ₦5,000';
+document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden'}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('lbClose').onclick=closeLightbox;
+document.getElementById('lightbox').addEventListener('click',e=>{if(e.target.id==='lightbox')closeLightbox()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+/* Skills + Journal restored from former portfolio database */
+async function loadSkillsBlog(){try{const h={apikey:SUPABASE_ANON_KEY,Authorization:'Bearer '+SUPABASE_ANON_KEY};
+const [sk,bl]=await Promise.all([fetch(SUPABASE_URL+'/rest/v1/skills?select=name,category&order=sort_order.asc',{headers:h}),
+fetch(SUPABASE_URL+'/rest/v1/blog_posts?select=title,slug,excerpt&status=eq.published',{headers:h})]);
+if(sk.ok){const rows=await sk.json();document.getElementById('skillList').innerHTML=rows.map(r=>'<span><b>'+r.category.trim()+'</b> · '+r.name+'</span>').join('')}
+if(bl.ok){const rows=await bl.json();document.getElementById('blogList').innerHTML=rows.map(r=>'<div class="tile"><b>Journal</b><h3>'+r.title+'</h3><p>'+(r.excerpt||'')+'</p><a href="/blog/'+r.slug+'">Read →</a></div>').join('')}
+}catch(e){console.warn('[portfolio] skills/journal load failed',e)}}
+loadSkillsBlog();
+loadFromDatabase();
+addEventListener('load',()=>setTimeout(()=>document.getElementById('loader').classList.add('done'),500));
+setTimeout(()=>document.getElementById('loader').classList.add('done'),1800);
+</script><script>addEventListener("load",()=>setTimeout(()=>{const sc=document.createElement("script");sc.src="media/videos.js";sc.onload=()=>document.querySelectorAll("video[data-vid]").forEach(v=>{if(window.PREVIEW_VIDEOS&&PREVIEW_VIDEOS[v.dataset.vid]){v.src=PREVIEW_VIDEOS[v.dataset.vid];v.play&&v.play().catch(()=>{})}});document.body.appendChild(sc)},800))</script></body></html>
